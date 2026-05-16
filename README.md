@@ -1,93 +1,60 @@
-# The Line Studio — Awwwards SOTM Clone
+# 🎬 The Line Animation Studio — Clone (Awwwards SOTM)
 
-A high-performance, pixel-perfect recreation of the award-winning **The Line Animation Studio** website. Built with a focus on buttery-smooth motion, complex scroll-triggered transformations, and a premium "Obsidian & Flare Red" aesthetic.
-
-## Project Overview
-
-This project serves as a technical demonstration of modern frontend capabilities, mimicking the intricate interactions and design system of an Awwwards "Site of the Month" winner. 
-
-### Key Highlights
-- **Smooth Scroll Architecture**: Integrated Lenis for consistent, high-end scrolling across all browsers.
-- **Dynamic Theming**: Real-time header and UI theme switching based on section intersection.
-- **Advanced Motion**: Leverages Framer Motion for scroll-bound rotations, parallax images, and staggered text reveals.
-- **Custom Interaction**: A specialized cursor system that morphs and provides contextual feedback (e.g., "Read More" prompts).
+**The Line Clone** es una recreación "Pixel Perfect" del sitio web de *The Line Animation Studio*, ganador del premio "Site of the Month" en Awwwards. Este proyecto demuestra habilidades avanzadas en desarrollo frontend, orquestación de animaciones complejas y diseño responsivo de alto nivel.
 
 ---
 
-## 🚀 Tech Stack
+## 🚀 Características Principales
 
-- **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) (Using the latest `@theme` engine)
-- **Animations**: [Framer Motion](https://www.framer.com/motion/) (`motion/react`)
-- **Smooth Scroll**: [Lenis](https://lenis.darkroom.engineering/)
-- **Type Safety**: [TypeScript](https://www.typescriptlang.org/)
-- **Utilities**: `clsx`, `tailwind-merge`
-
----
-
-## 🏗️ Project Structure
-
-The codebase follows an atomic-style architecture for high maintainability:
-
-```text
-├── app/                  # Next.js App Router, Global Styles, Providers
-├── components/           # UI Component Library
-│   ├── Client/           # Interactive Framer Motion components
-│   ├── Server/           # Static Layout & Text components
-│   └── SVGs/             # Optimized brand and icon components
-├── sections/             # Page-level compositions (Hero, News, Studio, etc.)
-├── hooks/                # Custom animation and viewport hooks
-├── utils/                # Helper functions (cn, lenis setup)
-└── public/               # Optimized assets (MP4 Hero, WEBP/PNG images)
-```
+- **Smooth Scrolling Inmersivo**: Implementación de scroll suave utilizando **Lenis** para una navegación fluida y natural.
+- **Micro-interacciones Dinámicas**: Orquestación de animaciones de entrada, hover y scroll-triggered mediante **Motion (Framer Motion)**.
+- **Diseño Adaptativo Extremo**: Interfaz optimizada meticulosamente para dispositivos móviles, tablets y monitores ultra-wide, manteniendo la proporción y el estilo visual.
+- **Video & Masking**: Uso avanzado de componentes de video sincronizados y máscaras visuales para una narrativa visual impactante.
+- **Navegación Inteligente**: Menú responsive con transiciones suaves y detección de estado en tiempo real (Studio Open/Closed).
 
 ---
 
-## ✨ Features Breakdown
+## 🛠️ Stack Tecnológico
 
-### 1. Scroll-Driven Hero
-The Hero section utilizes `useScroll` to transform a multiply-blend overlay and the primary logo as the user enters the site, creating a cinematic depth effect.
+El proyecto utiliza un stack de última generación para garantizar rendimiento y fidelidad visual:
 
-### 2. Sticky Video Backgrounds
-The "Group" section manages a sticky full-screen video background that stays pinned while project cards scroll over it, utilizing a complex `z-index` layering system.
-
-### 3. The Studio Image Parallax
-Images in the "The Studio" section respond to scroll progress with varying speeds and rotations, giving the layout a tactile, physical feel.
-
-### 4. Interactive Editorial Feed
-The News section features staggered text reveals and a custom cursor bubble that follows the mouse only when hovering over specific editorial cards.
-
-### 5. Responsive Design System
-A mobile-first approach where complex desktop layouts gracefully fold into a compact, premium mobile experience, managed via a global `WindowSizeProvider`.
+| Herramienta | Uso |
+| :--- | :--- |
+| **Next.js 15 (App Router)** | Framework principal para renderizado optimizado y routing. |
+| **Motion (Framer Motion 12)** | Motor de animaciones para transiciones y efectos de scroll. |
+| **Tailwind CSS 4** | Framework de estilos de última generación para un diseño modular. |
+| **TypeScript** | Desarrollo con tipado fuerte para una arquitectura limpia. |
+| **Lenis** | Librería de smooth scroll para una experiencia de usuario premium. |
+| **React 19** | Última versión de React para una gestión de componentes eficiente. |
 
 ---
 
-## 🛠️ Installation & Setup
+## 🎨 Desafíos Técnicos Superados
 
-1. **Clone the repository:**
+- **Sincronización de Motion & Scroll**: Lograr que las animaciones de rotación y traslación de las tarjetas se sintieran conectadas directamente con el progreso del scroll del usuario.
+- **Layout de Precisión**: Recreación de un diseño basado en una cuadrícula (grid) compleja que cambia drásticamente entre desktop y mobile manteniendo la jerarquía visual.
+- **Optimización de Assets**: Carga eficiente de videos y recursos pesados para no penalizar el rendimiento de la aplicación.
+
+---
+
+## 👤 Desarrollador
+**Cristian Escobar**
+- 🔗 [LinkedIn](https://www.linkedin.com/in/crisescobaro)
+- 🚀 Especialista en crear experiencias web que combinan diseño excepcional con código sólido.
+
+---
+
+## ⚙️ Instalación Local
+
+1. Clona el repositorio:
    ```bash
-   git clone https://github.com/yourusername/the-line-clone.git
-   cd the-line-clone
+   git clone https://github.com/tu-usuario/the-line-clone.git
    ```
-
-2. **Install dependencies:**
+2. Instala las dependencias:
    ```bash
    npm install
    ```
-
-3. **Run the development server:**
+3. Inicia el servidor de desarrollo:
    ```bash
    npm run dev
    ```
-
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
-
----
-
-## 📜 Credits
-
-- **Original Design**: [The Line Studio](https://thelinestudio.com/)
-- **Inspiration**: Awwwards Site of the Month
